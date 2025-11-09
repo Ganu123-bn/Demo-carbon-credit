@@ -1,0 +1,5 @@
+{
+  "name": "IoT Carbon & Solar Credit Monitor",
+  "description": "A web dashboard to monitor and manage solar and carbon credits from IoT devices. It displays real-time data, calculates credits, manages a user wallet, and provides AI-powered insights.",
+  "requestFramePermissions": []
+}
